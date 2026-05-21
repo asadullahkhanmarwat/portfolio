@@ -1,8 +1,5 @@
 import { Geist, Geist_Mono } from "next/font/google";
-<link
-  href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@700&display=swap"
-  rel="stylesheet"
-/>
+
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";

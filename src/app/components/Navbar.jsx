@@ -19,7 +19,7 @@ export default function Navbar() {
         <nav className="bg-[#111] border-b border-[#222] px-6 py-4 flex items-center justify-between">
 
             {/* Logo */}
-   <Link href="/" className="text-xl font-bold tracking-[0.3em]">
+   <Link href="/" className="text-xl font-bold tracking-[0.1em]">
   <span className="text-white">DASTAR</span><span className="text-[#ff6b35]">KHAN</span>
 </Link>
 

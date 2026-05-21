@@ -9,8 +9,8 @@ export default function Footer() {
 
         {/* Column 1 - Brand */}
         <div>
-          <h2 className=" text-medium tracking-widest font-medium mb-2">
-            DASTAR<span className="text-[#ff6b35]">KHAN</span>
+          <h2 className=" text-medium  font-medium mb-2">
+            DASTAR<span className="text-[#ff6b35] mx-0.5">KHAN</span>
           </h2>
           <p className="text-gray-500 text-sm leading-relaxed mb-4">
             From Kabul to Karachi, <br /> taste the tradition.
